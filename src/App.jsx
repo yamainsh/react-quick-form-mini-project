@@ -41,7 +41,7 @@ export default function App() {
   };
 
   return (
-    <main className="min-h-screen p-6 bg-gradient-to-br from-slate-100 to-slate-200 flex items-center justify-center">
+    <main className="min-h-screen p-6 bg-linear-to-br from-slate-100 to-slate-200 flex items-center justify-center">
       <section className="rounded-lg border border-slate-200 bg-white text-slate-950 w-full max-w-md shadow-lg overflow-hidden">
         <SurveyHeader />
         {isSubmitted ? (

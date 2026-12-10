@@ -66,7 +66,7 @@ export default function SurveyForm({
 
         <button
           type="submit"
-          className="inline-flex items-center gap-1.5 rounded-md bg-gradient-to-r from-purple-700 to-indigo-600 hover:opacity-95 text-white h-10 px-4 py-2 text-sm font-medium transition-opacity cursor-pointer"
+          className="inline-flex items-center gap-1.5 rounded-md bg-linear-to-r from-purple-700 to-indigo-600 hover:opacity-95 text-white h-10 px-4 py-2 text-sm font-medium transition-opacity cursor-pointer"
         >
           <Send className="h-4 w-4" aria-hidden="true" />
           <span>ส่งแบบสำรวจ</span>
