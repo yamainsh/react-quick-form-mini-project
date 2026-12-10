@@ -1,16 +1,49 @@
-# React + Vite
+# Movie Survey — React Quick Form Mini Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A movie preference survey web application built with **Vite + React** and **Tailwind CSS**.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Name and Email input fields with required & email format validation
+- Favorite movie selection rendered dynamically from a `MOVIES` constant array via radio inputs
+- Optional comment textarea
+- Form validation with Thai error messages:
+  - Name missing: `โปรดใส่ชื่อของคุณ`
+  - Email missing: `โปรดใส่อีเมลของคุณ`
+  - Invalid email format: `รูปแบบอีเมลไม่ถูกต้อง`
+  - No movie selected: `กรุณาเลือกหนังที่คุณชอบ`
+- Reset button to clear all inputs and validation states
+- Summary view displaying submitted information with a button to start a new survey
 
-## React Compiler
+## Project Structure
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```text
+src/
+├── components/
+│   ├── MovieList.jsx       # Renders selectable movie radio options
+│   ├── SurveyForm.jsx      # Survey form layout and action buttons
+│   ├── SurveyHeader.jsx    # Gradient card header
+│   ├── SurveySummary.jsx   # Post-submission summary view
+│   ├── TextAreaField.jsx   # Reusable textarea input component
+│   └── TextField.jsx       # Reusable text input component with validation state
+├── constants/
+│   └── movies.js           # Movie list & initial form state constants
+├── utils/
+│   └── validation.js       # Pure email and form validation helpers
+├── App.jsx                 # Application state & view orchestration
+├── index.css               # Tailwind CSS entry point
+└── main.jsx                # React root mount
+```
 
-## Expanding the Oxlint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```bash
+npm install
+npm run dev
+```
+
+## Build
+
+```bash
+npm run build
+```
