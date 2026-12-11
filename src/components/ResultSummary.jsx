@@ -1,6 +1,6 @@
 import { CircleCheckBig, RefreshCw } from "lucide-react";
 
-export default function SurveySummary({ formData, onRestart }) {
+export default function ResultSummary({ formData, onRestart }) {
   const hasComment = formData.comment.trim().length > 0;
 
   return (

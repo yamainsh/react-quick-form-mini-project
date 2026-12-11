@@ -1,7 +1,7 @@
 import { RefreshCw, Send } from "lucide-react";
-import MovieList from "./MovieList";
-import TextAreaField from "./TextAreaField";
-import TextField from "./TextField";
+import MovieOptions from "./MovieOptions";
+import TextArea from "./TextArea";
+import TextInput from "./TextInput";
 
 export default function SurveyForm({
   formData,
@@ -14,7 +14,7 @@ export default function SurveyForm({
   return (
     <form onSubmit={onSubmit} noValidate>
       <div className="p-6 space-y-6 pt-6">
-        <TextField
+        <TextInput
           id="name"
           name="name"
           label="ชื่อ"
@@ -25,7 +25,7 @@ export default function SurveyForm({
           onChange={onFieldChange}
         />
 
-        <TextField
+        <TextInput
           id="email"
           name="email"
           label="อีเมล"
@@ -36,14 +36,14 @@ export default function SurveyForm({
           onChange={onFieldChange}
         />
 
-        <MovieList
+        <MovieOptions
           movies={movies}
           selectedMovie={formData.movie}
           error={errors.movie}
           onChange={onFieldChange}
         />
 
-        <TextAreaField
+        <TextArea
           id="comment"
           name="comment"
           label="ความคิดเห็นเกี่ยวกับหนัง"
