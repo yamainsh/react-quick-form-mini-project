@@ -17,14 +17,14 @@ export default function SurveySummary({ formData, onRestart }) {
         <div className="space-y-3">
           <div className="grid grid-cols-3 gap-1">
             <span className="text-sm font-medium text-gray-500">ชื่อ:</span>
-            <span className="text-sm text-slate-900 col-span-2 break-words">
+            <span className="text-sm text-slate-900 col-span-2 wrap-break-word">
               {formData.name}
             </span>
           </div>
 
           <div className="grid grid-cols-3 gap-1">
             <span className="text-sm font-medium text-gray-500">อีเมล:</span>
-            <span className="text-sm text-slate-900 col-span-2 break-words">
+            <span className="text-sm text-slate-900 col-span-2 wrap-break-word">
               {formData.email}
             </span>
           </div>
@@ -44,7 +44,7 @@ export default function SurveySummary({ formData, onRestart }) {
             <p className="text-sm font-medium text-gray-500 mb-2">
               ความคิดเห็น:
             </p>
-            <p className="text-sm bg-gray-50 p-3 rounded-md text-slate-800 whitespace-pre-wrap break-words">
+            <p className="text-sm bg-gray-50 p-3 rounded-md text-slate-800 whitespace-pre-wrap wrap-break-word">
               {formData.comment}
             </p>
           </div>
