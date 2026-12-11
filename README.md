@@ -20,12 +20,12 @@ A movie preference survey web application built with **Vite + React** and **Tail
 ```text
 src/
 ├── components/
-│   ├── MovieList.jsx       # Renders selectable movie radio options
+│   ├── Header.jsx          # Gradient card header
+│   ├── MovieOptions.jsx    # Renders selectable movie radio options
+│   ├── ResultSummary.jsx   # Post-submission summary view
 │   ├── SurveyForm.jsx      # Survey form layout and action buttons
-│   ├── SurveyHeader.jsx    # Gradient card header
-│   ├── SurveySummary.jsx   # Post-submission summary view
-│   ├── TextAreaField.jsx   # Reusable textarea input component
-│   └── TextField.jsx       # Reusable text input component with validation state
+│   ├── TextArea.jsx        # Reusable textarea input component
+│   └── TextInput.jsx       # Reusable text input component with validation state
 ├── constants/
 │   └── movies.js           # Movie list & initial form state constants
 ├── utils/

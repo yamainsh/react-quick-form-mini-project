@@ -1,4 +1,4 @@
-export default function MovieList({
+export default function MovieOptions({
   movies,
   selectedMovie,
   error = "",
