@@ -1,7 +1,7 @@
 import { useState } from "react";
+import Header from "./components/Header";
+import ResultSummary from "./components/ResultSummary";
 import SurveyForm from "./components/SurveyForm";
-import SurveyHeader from "./components/SurveyHeader";
-import SurveySummary from "./components/SurveySummary";
 import { INITIAL_FORM_DATA, MOVIES } from "./constants/movies";
 import { validateSurveyForm } from "./utils/validation";
 
@@ -43,9 +43,9 @@ export default function App() {
   return (
     <main className="min-h-screen p-6 bg-linear-to-br from-slate-100 to-slate-200 flex items-center justify-center">
       <section className="rounded-lg border border-slate-200 bg-white text-slate-950 w-full max-w-md shadow-lg overflow-hidden">
-        <SurveyHeader />
+        <Header />
         {isSubmitted ? (
-          <SurveySummary formData={formData} onRestart={handleRestart} />
+          <ResultSummary formData={formData} onRestart={handleRestart} />
         ) : (
           <SurveyForm
             formData={formData}

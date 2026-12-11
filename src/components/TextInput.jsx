@@ -1,4 +1,4 @@
-export default function TextField({
+export default function TextInput({
   id,
   name,
   label,

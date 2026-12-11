@@ -1,4 +1,4 @@
-export default function TextAreaField({
+export default function TextArea({
   id,
   name,
   label,
